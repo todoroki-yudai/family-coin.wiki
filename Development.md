@@ -1,3 +1,5 @@
+# Init install
+
 ## init
 
 ```
@@ -118,3 +120,6 @@ server {
 # systemctl start nginx.service
 ```
 
+# Update
+
+TODO
