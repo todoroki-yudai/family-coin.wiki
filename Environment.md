@@ -75,7 +75,7 @@ v9.4.0
 
 ## phpmyadmin
 
-``
+```
 # apt-get install php php-fpm php7.0-mysql php-gettext php-common php-mbstring php7.0-mbstring
 # mkdir /var/www/phpmyadmin-family.peace-coin.org
 # chmod +x /var/www/phpmyadmin-family.peace-coin.org/test.php
