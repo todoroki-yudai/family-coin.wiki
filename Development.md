@@ -72,7 +72,7 @@ v9.4.0
 # cd /root/family-coin/coin-app/vue-element-admin
 # npm install
 # ln -s /var/www/html /root/family-coin/coin-app/vue-element-admin/dist
-# cd npm run build:prod
+# npm run build:prod
 ```
 
 ## phpmyadmin
@@ -122,4 +122,9 @@ server {
 
 # Update
 
-TODO
+## application
+
+```
+cd /root/family-coin/coin-app/vue-element-admin
+npm run build:prod
+```
