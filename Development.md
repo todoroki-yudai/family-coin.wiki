@@ -120,7 +120,17 @@ server {
 # systemctl start nginx.service
 ```
 
-# Update
+## hosts
+
+```
+# vi /etc/hosts
+-----
+ :
+127.0.0.1 mysql  # add this line
+-----
+```
+
+# Deply
 
 ## application
 
