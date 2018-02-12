@@ -132,18 +132,19 @@ server {
 
 # Deply
 
-## application
-
 ## api
 
 ```
-cd /root/family-coin
-git pull origin master
+# cd /root/family-coin
+# git pull origin master
+# pm2 reload all
 ```
 
+## application
+
 ```
-cd /root/family-coin/coin-app/vue-element-admin
-git pull origin master
-npm run build:prod
+# cd /root/family-coin/coin-app/vue-element-admin
+# git pull origin master
+# npm run build:prod
 ```
 
